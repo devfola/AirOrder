@@ -1,0 +1,38 @@
+{
+  "failedHold": {
+    "observedByStationUTC": "2026-12-03T05:33:35.917Z",
+    "windowUTC": "2026-12-03T05:34:30.842Z",
+    "payment": "failed",
+    "reason": "Insufficient buyer-to-station channel liquidity."
+  },
+  "outage": {
+    "outcome": "unverified",
+    "coverage": 0.842208,
+    "longestGapSeconds": 5.6805,
+    "evidenceSHA256": "aaf6bef92be17a16dccfb8fa55b923a90b4ed6b3ba9b38569534a7f4ab5abdf8",
+    "payment": "released",
+    "receipt": {
+      "paymentHash": "0xf83084ec57fcdd63b3953125f868770911b52f736009385367497755e2054d98",
+      "stationStatus": "Cancelled",
+      "buyerStatus": "Failed",
+      "checkedAt": "2026-12-03T05:34:31.597Z",
+      "network": "devnet",
+      "buyer": {
+        "pubkey": "0261bf2dfa8bfb78908fdccaf604680fb68141a26b495187de2b20642e66eb6f90",
+        "version": "0.9.0",
+        "chain_hash": "0x334344de0a2691374f9220952fe87930e4ec017a651821f311faae73ab778015"
+      },
+      "station": {
+        "pubkey": "0289f3fe31620c420dcff0265621ab45651da4d3fca3e47f1a5f12a1f57df7b6b6",
+        "version": "0.9.0",
+        "chain_hash": "0x334344de0a2691374f9220952fe87930e4ec017a651821f311faae73ab778015"
+      },
+      "asset": "CKB",
+      "amountShannons": 10000,
+      "feeShannons": 0
+    }
+  },
+  "stationNetShannons": 0,
+  "outstandingHolds": 0,
+  "checkedUTC": "2026-12-03T05:34:31.637Z"
+}

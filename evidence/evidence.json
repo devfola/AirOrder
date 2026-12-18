@@ -1,0 +1,376 @@
+{
+  "role": "judge",
+  "recorded": true,
+  "network": "Local devnet",
+  "fiberStatus": "Recorded Fiber results · 1 settled",
+  "stations": [
+    {
+      "id": "relay",
+      "name": "Relay FM"
+    }
+  ],
+  "nodes": {
+    "buyer": {
+      "pubkey": "0261bf2dfa8bfb78908fdccaf604680fb68141a26b495187de2b20642e66eb6f90",
+      "version": "0.9.0",
+      "chain_hash": "0x334344de0a2691374f9220952fe87930e4ec017a651821f311faae73ab778015"
+    },
+    "station": {
+      "pubkey": "0289f3fe31620c420dcff0265621ab45651da4d3fca3e47f1a5f12a1f57df7b6b6",
+      "version": "0.9.0",
+      "chain_hash": "0x334344de0a2691374f9220952fe87930e4ec017a651821f311faae73ab778015"
+    }
+  },
+  "monitor": {
+    "mode": "Recorded observation"
+  },
+  "pilotFeeCAD": 20,
+  "receivedRevenueCAD": 0,
+  "sessionStartUTC": "2026-12-03T05:16:28Z",
+  "campaigns": [
+    {
+      "id": "63efe8dbbadeab6d63fe6201",
+      "name": "Northline Coffee · Morning rotation",
+      "stationId": "relay",
+      "station": "Relay FM",
+      "advertiser": "Northline Studio",
+      "creative": {
+        "id": "3c2cfb5e935ecb81f2d87179",
+        "name": "Northline Coffee.wav",
+        "duration": 30.0,
+        "digest": "02f90bdfbb58a751c694a953ebf2b225a862900385bd33c57a1c9e86b7802234",
+        "url": "creative.wav"
+      },
+      "terms": "One payment per full approved recording heard inside its booked UTC window. Funds must be held before the window opens. Incomplete or interrupted observations require review. Unresolved holds are cancelled after five minutes of review.",
+      "version": "9f0b43850d66c0442b44d720385065f71e3d5c85b28c1db3c092397baa229103",
+      "status": "accepted",
+      "createdUTC": "2026-12-03T05:29:24.710Z",
+      "authorized": true,
+      "broadcastScheduled": true,
+      "broadcastAvailable": true,
+      "price": 100000000,
+      "cap": 300000000,
+      "feeCap": 0,
+      "asset": "CKB",
+      "slots": [
+        {
+          "id": "84fc56d6e543fdf58ff61bed",
+          "number": 1,
+          "start": "2026-12-03T05:30:08.000Z",
+          "end": "2026-12-03T05:30:44.000Z",
+          "outcome": "heard",
+          "payment": "paid",
+          "reason": "The approved recording matched from beginning to end inside the UTC window.",
+          "paymentNote": "Station and buyer confirmed settlement.",
+          "amount": 100000000,
+          "fee": 0,
+          "clip": "airing-1.wav",
+          "digest": "45b52982fe5f8b97589c1e38c9147615fcb545df8c36d4b6ec4aa248b3e36462",
+          "confidence": 1.0,
+          "matchedSeconds": 30.0,
+          "coverage": 1.0,
+          "matchStart": "2026-12-03T05:30:10.000Z",
+          "referenceSeconds": 30.0,
+          "canConfirm": false,
+          "matchAlgorithm": "aligned-waveform-v1",
+          "longestGapSeconds": 0,
+          "beginsWithMatch": true,
+          "endsWithMatch": true,
+          "referenceSHA256": "02f90bdfbb58a751c694a953ebf2b225a862900385bd33c57a1c9e86b7802234",
+          "paymentHash": "0xccfd901d021e215fdc6aa88bd6c8e32669aeeb5c87429a4c911265a063a52228",
+          "receipt": {
+            "paymentHash": "0xccfd901d021e215fdc6aa88bd6c8e32669aeeb5c87429a4c911265a063a52228",
+            "stationStatus": "Paid",
+            "buyerStatus": "Success",
+            "checkedAt": "2026-12-03T05:30:59.351Z",
+            "network": "devnet",
+            "buyer": {
+              "pubkey": "0261bf2dfa8bfb78908fdccaf604680fb68141a26b495187de2b20642e66eb6f90",
+              "version": "0.9.0",
+              "chain_hash": "0x334344de0a2691374f9220952fe87930e4ec017a651821f311faae73ab778015"
+            },
+            "station": {
+              "pubkey": "0289f3fe31620c420dcff0265621ab45651da4d3fca3e47f1a5f12a1f57df7b6b6",
+              "version": "0.9.0",
+              "chain_hash": "0x334344de0a2691374f9220952fe87930e4ec017a651821f311faae73ab778015"
+            },
+            "asset": "CKB",
+            "amountShannons": 100000000,
+            "feeShannons": 0
+          },
+          "heldAt": "2026-12-03T05:29:27.134Z",
+          "reviewDecision": null,
+          "reviewReason": null,
+          "reviewer": null,
+          "reviewedAt": null,
+          "events": [
+            {
+              "at": "2026-12-03T05:29:25.616Z",
+              "kind": "reserved",
+              "detail": "100000000"
+            },
+            {
+              "at": "2026-12-03T05:29:27.161Z",
+              "kind": "held",
+              "detail": "Both nodes confirmed the hold before airtime."
+            },
+            {
+              "at": "2026-12-03T05:30:51.811Z",
+              "kind": "heard",
+              "detail": "The approved recording matched from beginning to end inside the UTC window."
+            },
+            {
+              "at": "2026-12-03T05:30:51.917Z",
+              "kind": "Restart test",
+              "detail": "Worker exited after settle_invoice returned, before local reconciliation."
+            },
+            {
+              "at": "2026-12-03T05:30:59.377Z",
+              "kind": "paid",
+              "detail": "Station and buyer confirmed settlement."
+            }
+          ]
+        },
+        {
+          "id": "89084be54c6e0c23e830cef9",
+          "number": 2,
+          "start": "2026-12-03T05:30:50.000Z",
+          "end": "2026-12-03T05:31:26.000Z",
+          "outcome": "shortened",
+          "payment": "released",
+          "reason": "Only part of the approved recording matched. Automatic settlement is disabled.",
+          "paymentNote": "Station invoice closed and buyer has no live payment.",
+          "amount": 100000000,
+          "fee": 0,
+          "clip": "airing-2.wav",
+          "digest": "90ea17c71261ec1d72d983d418581c48208d96b54a4a581466d87dce73f5e6fa",
+          "confidence": 1.0,
+          "matchedSeconds": 12.0,
+          "coverage": 1.0,
+          "matchStart": "2026-12-03T05:30:52.000Z",
+          "referenceSeconds": 30.0,
+          "canConfirm": false,
+          "matchAlgorithm": "aligned-waveform-v1",
+          "longestGapSeconds": 0,
+          "beginsWithMatch": true,
+          "endsWithMatch": false,
+          "referenceSHA256": "02f90bdfbb58a751c694a953ebf2b225a862900385bd33c57a1c9e86b7802234",
+          "paymentHash": "0xac880c73616a6708fc6d7d20d11b46ea56e15b3f7417acf082d9a8a8f10c9813",
+          "receipt": {
+            "paymentHash": "0xac880c73616a6708fc6d7d20d11b46ea56e15b3f7417acf082d9a8a8f10c9813",
+            "stationStatus": "Cancelled",
+            "buyerStatus": "Failed",
+            "checkedAt": "2026-12-03T05:31:38.707Z",
+            "network": "devnet",
+            "buyer": {
+              "pubkey": "0261bf2dfa8bfb78908fdccaf604680fb68141a26b495187de2b20642e66eb6f90",
+              "version": "0.9.0",
+              "chain_hash": "0x334344de0a2691374f9220952fe87930e4ec017a651821f311faae73ab778015"
+            },
+            "station": {
+              "pubkey": "0289f3fe31620c420dcff0265621ab45651da4d3fca3e47f1a5f12a1f57df7b6b6",
+              "version": "0.9.0",
+              "chain_hash": "0x334344de0a2691374f9220952fe87930e4ec017a651821f311faae73ab778015"
+            },
+            "asset": "CKB",
+            "amountShannons": 100000000,
+            "feeShannons": 0
+          },
+          "heldAt": "2026-12-03T05:29:47.086Z",
+          "reviewDecision": "cancel",
+          "reviewReason": "The listener matched 12 of 30 seconds. The approved ending is missing.",
+          "reviewer": "editor",
+          "reviewedAt": "2026-12-03T05:31:37.887Z",
+          "events": [
+            {
+              "at": "2026-12-03T05:29:45.521Z",
+              "kind": "reserved",
+              "detail": "100000000"
+            },
+            {
+              "at": "2026-12-03T05:29:47.120Z",
+              "kind": "held",
+              "detail": "Both nodes confirmed the hold before airtime."
+            },
+            {
+              "at": "2026-12-03T05:31:33.833Z",
+              "kind": "shortened",
+              "detail": "Only part of the approved recording matched. Automatic settlement is disabled."
+            },
+            {
+              "at": "2026-12-03T05:31:37.889Z",
+              "kind": "Review cancel",
+              "detail": "The listener matched 12 of 30 seconds. The approved ending is missing."
+            },
+            {
+              "at": "2026-12-03T05:31:38.730Z",
+              "kind": "released",
+              "detail": "Station invoice closed and buyer has no live payment."
+            }
+          ]
+        },
+        {
+          "id": "869d42884e7bfb2980906e34",
+          "number": 3,
+          "start": "2026-12-03T05:31:32.000Z",
+          "end": "2026-12-03T05:32:08.000Z",
+          "outcome": "missed",
+          "payment": "released",
+          "reason": "The listener covered the window and found no matching approved recording.",
+          "paymentNote": "Station invoice closed and buyer has no live payment.",
+          "amount": 100000000,
+          "fee": 0,
+          "clip": "airing-3.wav",
+          "digest": "aaf6bef92be17a16dccfb8fa55b923a90b4ed6b3ba9b38569534a7f4ab5abdf8",
+          "confidence": 0.0,
+          "matchedSeconds": 0.0,
+          "coverage": 1.0,
+          "matchStart": null,
+          "referenceSeconds": 30.0,
+          "canConfirm": false,
+          "matchAlgorithm": "aligned-waveform-v1",
+          "longestGapSeconds": 0,
+          "beginsWithMatch": false,
+          "endsWithMatch": false,
+          "referenceSHA256": "02f90bdfbb58a751c694a953ebf2b225a862900385bd33c57a1c9e86b7802234",
+          "paymentHash": "0xba39b18d3ec5734941ca08367f2e2882e0c9690fe69bb93a3364b431066b6cb3",
+          "receipt": {
+            "paymentHash": "0xba39b18d3ec5734941ca08367f2e2882e0c9690fe69bb93a3364b431066b6cb3",
+            "stationStatus": "Cancelled",
+            "buyerStatus": "Failed",
+            "checkedAt": "2026-12-03T05:32:14.432Z",
+            "network": "devnet",
+            "buyer": {
+              "pubkey": "0261bf2dfa8bfb78908fdccaf604680fb68141a26b495187de2b20642e66eb6f90",
+              "version": "0.9.0",
+              "chain_hash": "0x334344de0a2691374f9220952fe87930e4ec017a651821f311faae73ab778015"
+            },
+            "station": {
+              "pubkey": "0289f3fe31620c420dcff0265621ab45651da4d3fca3e47f1a5f12a1f57df7b6b6",
+              "version": "0.9.0",
+              "chain_hash": "0x334344de0a2691374f9220952fe87930e4ec017a651821f311faae73ab778015"
+            },
+            "asset": "CKB",
+            "amountShannons": 100000000,
+            "feeShannons": 0
+          },
+          "heldAt": "2026-12-03T05:30:29.314Z",
+          "reviewDecision": null,
+          "reviewReason": null,
+          "reviewer": null,
+          "reviewedAt": null,
+          "events": [
+            {
+              "at": "2026-12-03T05:30:27.582Z",
+              "kind": "reserved",
+              "detail": "100000000"
+            },
+            {
+              "at": "2026-12-03T05:30:29.331Z",
+              "kind": "held",
+              "detail": "Both nodes confirmed the hold before airtime."
+            },
+            {
+              "at": "2026-12-03T05:32:13.459Z",
+              "kind": "missed",
+              "detail": "The listener covered the window and found no matching approved recording."
+            },
+            {
+              "at": "2026-12-03T05:32:14.504Z",
+              "kind": "released",
+              "detail": "Station invoice closed and buyer has no live payment."
+            }
+          ]
+        }
+      ],
+      "csv": "receipts.csv",
+      "network": "devnet",
+      "totals": {
+        "earned": 100000000,
+        "fees": 0,
+        "held": 0,
+        "reserved": 0,
+        "available": 200000000
+      }
+    }
+  ],
+  "exportedAt": "2026-12-03T05:43:13.419Z",
+  "reconciliation": {
+    "before": {
+      "buyer": {
+        "channel_id": "0x4d138cf4ebbb01ae5f0e669d159031fd9d2ea3a93c9ba2638ddd596174c78151",
+        "local_balance": "0x438b4e8df0",
+        "remote_balance": "0x2710",
+        "offered_tlc_balance": "0x0",
+        "received_tlc_balance": "0x0",
+        "tlc_states": [
+          {
+            "Outbound": "RemoveAckConfirmed"
+          }
+        ],
+        "pending_tlcs": 0
+      },
+      "station": {
+        "channel_id": "0x4d138cf4ebbb01ae5f0e669d159031fd9d2ea3a93c9ba2638ddd596174c78151",
+        "local_balance": "0x2710",
+        "remote_balance": "0x438b4e8df0",
+        "offered_tlc_balance": "0x0",
+        "received_tlc_balance": "0x0",
+        "tlc_states": [
+          {
+            "Inbound": "RemoveAckConfirmed"
+          }
+        ],
+        "pending_tlcs": 0
+      }
+    },
+    "after": {
+      "buyer": {
+        "channel_id": "0x4d138cf4ebbb01ae5f0e669d159031fd9d2ea3a93c9ba2638ddd596174c78151",
+        "local_balance": "0x438558acf0",
+        "remote_balance": "0x5f60810",
+        "offered_tlc_balance": "0x0",
+        "received_tlc_balance": "0x0",
+        "tlc_states": [
+          {
+            "Outbound": "RemoveAckConfirmed"
+          }
+        ],
+        "pending_tlcs": 0
+      },
+      "station": {
+        "channel_id": "0x4d138cf4ebbb01ae5f0e669d159031fd9d2ea3a93c9ba2638ddd596174c78151",
+        "local_balance": "0x5f60810",
+        "remote_balance": "0x438558acf0",
+        "offered_tlc_balance": "0x0",
+        "received_tlc_balance": "0x0",
+        "tlc_states": [
+          {
+            "Inbound": "RemoveAckConfirmed"
+          }
+        ],
+        "pending_tlcs": 0
+      }
+    },
+    "repeatedEvidenceSHA256": "45b52982fe5f8b97589c1e38c9147615fcb545df8c36d4b6ec4aa248b3e36462",
+    "tests": [
+      "Chrome upload and preview of 30-second creative",
+      "Browser rejected a 2 CKB budget for three 1 CKB slots",
+      "Advertiser created the three-slot order",
+      "Station accepted frozen terms",
+      "Advertiser authorized the cap",
+      "Station scheduled real HTTP playout",
+      "Worker exited immediately after real settle_invoice and recovered",
+      "Independent reanalysis produced identical evidence and no new payment",
+      "Reviewer cancelled shortened play",
+      "Healthy listener confirmed silent slot",
+      "Two-node balances matched 1 CKB earnings and zero holds",
+      "Both desks retained reconciled totals after reload",
+      "390px mobile evidence playback advanced",
+      "Judge interface had no spending controls"
+    ],
+    "finishedUTC": "2026-12-03T05:32:17.504Z",
+    "stationDeltaShannons": 100000000,
+    "outstandingHolds": 0
+  }
+}

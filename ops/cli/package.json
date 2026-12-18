@@ -1,0 +1,7 @@
+{
+  "name": "airorder-devnet",
+  "private": true,
+  "dependencies": {
+    "@offckb/cli": "0.5.0"
+  }
+}

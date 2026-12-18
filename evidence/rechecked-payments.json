@@ -1,0 +1,28 @@
+{
+  "checkedUTC": "2026-12-08T05:23:25.596Z",
+  "network": "devnet",
+  "campaign": "63efe8dbbadeab6d63fe6201",
+  "slots": [
+    {
+      "slot": 1,
+      "paymentHash": "0xccfd901d021e215fdc6aa88bd6c8e32669aeeb5c87429a4c911265a063a52228",
+      "station": "Paid",
+      "buyer": "Success"
+    },
+    {
+      "slot": 2,
+      "paymentHash": "0xac880c73616a6708fc6d7d20d11b46ea56e15b3f7417acf082d9a8a8f10c9813",
+      "station": "Cancelled",
+      "buyer": "Failed"
+    },
+    {
+      "slot": 3,
+      "paymentHash": "0xba39b18d3ec5734941ca08367f2e2882e0c9690fe69bb93a3364b431066b6cb3",
+      "station": "Cancelled",
+      "buyer": "Failed"
+    }
+  ],
+  "settledShannons": 100000000,
+  "routingFeeShannons": 0,
+  "availableShannons": 200000000
+}

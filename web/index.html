@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#faf8f2">
+  <title>AirOrder · Book and verify internet radio ads</title>
+  <meta name="description" content="Book radio spots, replay what aired and follow each payment from the advertiser to the station.">
+  <link rel="canonical" href="https://airorder.pages.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AirOrder · Book and verify internet radio ads">
+  <meta property="og:description" content="Book radio spots, replay what aired and follow each payment from the advertiser to the station.">
+  <meta property="og:url" content="https://airorder.pages.dev/">
+  <meta property="og:image" content="https://airorder.pages.dev/share.png">
+  <meta property="og:image:alt" content="AirOrder player showing the Northline Coffee recording on Relay FM">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+    if (/^\/(?:desk|access)\/(?:advertiser|station|reviewer)\/?$/.test(location.pathname)) {
+      const base = document.createElement('base');
+      base.href = location.origin + '/';
+      document.head.append(base);
+    }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="./brand/mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./connect.js"></script>
+  <script defer src="./monitor.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <header class="masthead">
+      <a class="brand" href="#airings" aria-label="AirOrder home"><img src="./brand/wordmark.svg" alt="AirOrder"></a>
+      <nav id="nav" aria-label="Campaign navigation"></nav>
+    </header>
+      <main id="main" tabindex="-1" aria-busy="true">
+        <section class="loading"><h1>Opening AirOrder…</h1></section>
+      </main>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-inner"></div></dialog>
+  <div id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>

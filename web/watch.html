@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fbf9f3">
+  <title>AirOrder · From radio booking to payment</title>
+  <meta name="description" content="Follow one radio booking, hear where the ad cuts out and see why only one payment settled.">
+  <link rel="canonical" href="https://airorder.pages.dev/watch">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AirOrder · From radio booking to payment">
+  <meta property="og:description" content="Follow one radio booking, hear where the ad cuts out and see why only one payment settled.">
+  <meta property="og:url" content="https://airorder.pages.dev/watch">
+  <meta property="og:image" content="https://airorder.pages.dev/share.png">
+  <meta property="og:image:alt" content="AirOrder player showing the Northline Coffee recording on Relay FM">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="./brand/mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <style>
+    .theater { width:min(1080px,calc(100% - 40px),max(740px,calc((100svh - 192px) * 1.77778))); margin:0 auto; }
+    .theater header { display:flex; justify-content:space-between; align-items:center; height:72px; }
+    .theater main { padding:0 0 1.5rem; }
+    .theater a { font-weight:600; }
+    .screen, video { display:block; width:100%; aspect-ratio:16/9; background:var(--ink); }
+    .screen { position:relative; overflow:hidden; border-radius:16px; }
+    .cover { position:absolute; inset:0; background:#f1eee5; display:flex; align-items:center; justify-content:space-evenly; gap:2%; padding:5%; }
+    .cover img { width:29%; mix-blend-mode:multiply; }
+    .cover h1 { font-size:clamp(1.6rem,min(6vw,9vh),5.8rem); line-height:1; margin:0 0 .4em; }
+    .cover h1 span { color:var(--accent); }
+    .cover button { display:inline-flex; gap:.6em; align-items:center; padding:.7em 1em; font-weight:600; font-size:clamp(.9rem,1.5vw,1.15rem); color:white; border:none; border-radius:9px; background:var(--accent); }
+    .cover button:disabled { opacity:.85; }
+    .cover button:hover { background:#92331f; }
+    .chapters { margin:16px 0 20px; display:grid; grid-template-columns:repeat(5,1fr); gap:6px; }
+    .chapters button { display:flex; align-items:center; justify-content:center; gap:.52em; padding:10px 2px; font-weight:600; border:0; border-radius:10px; background:none; }
+    .chapters button:hover { background:var(--rail); }
+    .chapters [aria-current] { background:#e9eee4; }
+    .chapters time { color:var(--accent); font-size:.89em; font-variant-numeric:tabular-nums; }
+    .extra { color:var(--sub); font-size:.94rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; }
+    .extra a { color:var(--accent); }
+    @media(max-width:800px) {
+      .chapters button { flex-direction:column; gap:2px; }
+    }
+    @media(max-width:580px) {
+      .screen { border-radius:10px; }
+      .cover h1 { font-size:7.3vw; }
+      .cover button { padding:.64em .86em; min-height:42px; }
+      .theater header { height:66px; }
+      .theater .brand img { width:124px; }
+      .chapters { grid-template-columns:1fr; gap:2px; }
+      .chapters button { flex-direction:row; justify-content:flex-start; gap:1em; padding:13px; }
+      .chapters time { min-width:3em; }
+    }
+  </style>
+</head>
+<body>
+  <div class="theater">
+    <header>
+      <a class="brand" href="./" aria-label="AirOrder home"><img src="./brand/wordmark.svg" alt="AirOrder"></a>
+      <a href="./book">Try a booking <span aria-hidden="true">→</span></a>
+    </header>
+    <main>
+      <div class="screen">
+        <video playsinline preload="auto" aria-label="AirOrder narrated walkthrough with captions"></video>
+        <div class="cover">
+          <div>
+            <h1>Three radio spots.<br><span>One payment.</span></h1>
+            <button id="start" disabled><svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path fill="currentColor" d="M3 1v14L15 8Z"/></svg><span role="status">Loading video…</span></button>
+          </div>
+          <img src="./listener.webp" alt="">
+        </div>
+      </div>
+      <nav class="chapters" aria-label="Video chapters">
+        <button data-start="0" disabled><time datetime="PT0S">0:00</time> Overview</button>
+        <button data-start="8.9" disabled><time datetime="PT8.9S">0:09</time> Book an ad</button>
+        <button data-start="36.7" disabled><time datetime="PT36.7S">0:37</time> Listen</button>
+        <button data-start="51.1" disabled><time datetime="PT51.1S">0:51</time> Compare</button>
+        <button data-start="86" disabled><time datetime="PT86S">1:26</time> Fiber receipts</button>
+      </nav>
+      <div class="extra">
+        <span id="status" role="status">English narration · On-screen captions</span>
+        <a href="./demo.mp4" download="AirOrder-demo.mp4">Download MP4</a>
+      </div>
+      <noscript><a href="./demo.mp4">Play the narrated demo</a></noscript>
+    </main>
+  </div>
+  <script>
+    const player = document.querySelector('video');
+    const cover = document.querySelector('.cover');
+    const start = document.querySelector('#start');
+    const statusLine = document.querySelector('#status');
+    const chapters = [...document.querySelectorAll('[data-start]')];
+    const source = './demo.mp4';
+    const enable = () => {
+      start.disabled = false;
+      const s=Math.round(player.duration);
+      const label=Number.isFinite(s)?'Play demo · '+Math.floor(s/60)+':'+String(s%60).padStart(2,'0'):'Play demo';
+      start.setAttribute('aria-label',label);
+      start.querySelector('span').textContent=label;
+      for (const b of chapters) b.disabled = false;
+    };
+    player.onloadedmetadata=enable;
+    function watch(seconds) {
+      cover.hidden = true;
+      player.controls = true;
+      player.currentTime = seconds;
+      player.play().catch(() => { statusLine.textContent = 'Press play to start the video.'; });
+    }
+    start.onclick = () => { watch(0); player.focus(); };
+    for (const b of chapters) b.onclick = () => watch(Number(b.dataset.start));
+    player.ontimeupdate = () => {
+      const active = chapters.filter(b => +b.dataset.start <= player.currentTime).pop();
+      for (const b of chapters) {
+        if (b === active) b.setAttribute('aria-current','step');
+        else b.removeAttribute('aria-current');
+      }
+    };
+    player.onplaying = () => { statusLine.textContent = 'English narration · On-screen captions'; };
+    player.onerror = () => {
+      cover.hidden = true;
+      player.controls = true;
+      statusLine.textContent = 'Playback failed. Download the MP4 to watch it.';
+    };
+    async function prepare() {
+      // Pages can return HTTP 200 for range requests. A local blob lets the
+      // browser seek anywhere without having to play the preceding chapters.
+      try {
+        const response = await fetch(source);
+        if (!response.ok || !response.headers.get('content-type')?.startsWith('video/mp4')) throw Error();
+        const blob = await response.blob();
+        if (!blob.size) throw Error();
+        player.src = URL.createObjectURL(blob);
+        player.oncanplay=enable;
+      } catch {
+        player.src = source;
+        player.controls = true;
+        cover.hidden = true;
+        player.oncanplay = enable;
+      }
+    }
+    prepare();
+  </script>
+</body>
+</html>

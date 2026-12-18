@@ -1,0 +1,146 @@
+{
+  "start_utc": "2026-12-03T05:24:40.987539Z",
+  "nodes": {
+    "buyer": {
+      "pubkey": "0261bf2dfa8bfb78908fdccaf604680fb68141a26b495187de2b20642e66eb6f90",
+      "version": "0.9.0",
+      "chain_hash": "0x334344de0a2691374f9220952fe87930e4ec017a651821f311faae73ab778015",
+      "commit_hash": "e6cb7ac 2026-08-06"
+    },
+    "station": {
+      "pubkey": "0289f3fe31620c420dcff0265621ab45651da4d3fca3e47f1a5f12a1f57df7b6b6",
+      "version": "0.9.0",
+      "chain_hash": "0x334344de0a2691374f9220952fe87930e4ec017a651821f311faae73ab778015",
+      "commit_hash": "e6cb7ac 2026-08-06"
+    }
+  },
+  "before": {
+    "buyer": {
+      "channel_id": "0x4d138cf4ebbb01ae5f0e669d159031fd9d2ea3a93c9ba2638ddd596174c78151",
+      "local_balance": "0x438b4eb500",
+      "remote_balance": "0x0",
+      "offered_tlc_balance": "0x0",
+      "received_tlc_balance": "0x0",
+      "pending_tlcs": 0
+    },
+    "station": {
+      "channel_id": "0x4d138cf4ebbb01ae5f0e669d159031fd9d2ea3a93c9ba2638ddd596174c78151",
+      "local_balance": "0x0",
+      "remote_balance": "0x438b4eb500",
+      "offered_tlc_balance": "0x0",
+      "received_tlc_balance": "0x0",
+      "pending_tlcs": 0
+    }
+  },
+  "runs": {
+    "settle": {
+      "hash": "0x90d2460d24de7a8ca2ba5749f3f86fde64d0f8ceaf5208623b131173b41aee3a",
+      "amount_shannons": 10000,
+      "hold_observed_utc": "2026-12-03T05:24:41.087502Z",
+      "held": {
+        "buyer": {
+          "channel_id": "0x4d138cf4ebbb01ae5f0e669d159031fd9d2ea3a93c9ba2638ddd596174c78151",
+          "local_balance": "0x438b4eb500",
+          "remote_balance": "0x0",
+          "offered_tlc_balance": "0x2710",
+          "received_tlc_balance": "0x0",
+          "pending_tlcs": 1
+        },
+        "station": {
+          "channel_id": "0x4d138cf4ebbb01ae5f0e669d159031fd9d2ea3a93c9ba2638ddd596174c78151",
+          "local_balance": "0x0",
+          "remote_balance": "0x438b4eb500",
+          "offered_tlc_balance": "0x0",
+          "received_tlc_balance": "0x2710",
+          "pending_tlcs": 1
+        }
+      },
+      "hold_payer_status": "Inflight",
+      "hold_station_status": "Received",
+      "payer_status": "Success",
+      "station_status": "Paid",
+      "fee_shannons": 0,
+      "reconciled_utc": "2026-12-03T05:24:42.145750Z",
+      "after": {
+        "buyer": {
+          "channel_id": "0x4d138cf4ebbb01ae5f0e669d159031fd9d2ea3a93c9ba2638ddd596174c78151",
+          "local_balance": "0x438b4e8df0",
+          "remote_balance": "0x2710",
+          "offered_tlc_balance": "0x0",
+          "received_tlc_balance": "0x0",
+          "pending_tlcs": 0
+        },
+        "station": {
+          "channel_id": "0x4d138cf4ebbb01ae5f0e669d159031fd9d2ea3a93c9ba2638ddd596174c78151",
+          "local_balance": "0x2710",
+          "remote_balance": "0x438b4e8df0",
+          "offered_tlc_balance": "0x0",
+          "received_tlc_balance": "0x0",
+          "pending_tlcs": 0
+        }
+      }
+    },
+    "cancel": {
+      "hash": "0xf5dd8abd81c830a422a9eebc52fcf74e548586dd9c5bdb6748decd06b8d88ddd",
+      "amount_shannons": 10000,
+      "hold_observed_utc": "2026-12-03T05:24:43.170192Z",
+      "held": {
+        "buyer": {
+          "channel_id": "0x4d138cf4ebbb01ae5f0e669d159031fd9d2ea3a93c9ba2638ddd596174c78151",
+          "local_balance": "0x438b4e8df0",
+          "remote_balance": "0x2710",
+          "offered_tlc_balance": "0x2710",
+          "received_tlc_balance": "0x0",
+          "pending_tlcs": 1
+        },
+        "station": {
+          "channel_id": "0x4d138cf4ebbb01ae5f0e669d159031fd9d2ea3a93c9ba2638ddd596174c78151",
+          "local_balance": "0x2710",
+          "remote_balance": "0x438b4e8df0",
+          "offered_tlc_balance": "0x0",
+          "received_tlc_balance": "0x2710",
+          "pending_tlcs": 1
+        }
+      },
+      "hold_payer_status": "Inflight",
+      "hold_station_status": "Received",
+      "payer_status": "Failed",
+      "station_status": "Cancelled",
+      "fee_shannons": 0,
+      "reconciled_utc": "2026-12-03T05:26:14.716516Z",
+      "after": {
+        "buyer": {
+          "channel_id": "0x4d138cf4ebbb01ae5f0e669d159031fd9d2ea3a93c9ba2638ddd596174c78151",
+          "local_balance": "0x438b4e8df0",
+          "remote_balance": "0x2710",
+          "offered_tlc_balance": "0x0",
+          "received_tlc_balance": "0x0",
+          "tlc_states": [
+            {
+              "Outbound": "RemoveAckConfirmed"
+            }
+          ],
+          "pending_tlcs": 0
+        },
+        "station": {
+          "channel_id": "0x4d138cf4ebbb01ae5f0e669d159031fd9d2ea3a93c9ba2638ddd596174c78151",
+          "local_balance": "0x2710",
+          "remote_balance": "0x438b4e8df0",
+          "offered_tlc_balance": "0x0",
+          "received_tlc_balance": "0x0",
+          "tlc_states": [
+            {
+              "Inbound": "RemoveAckConfirmed"
+            }
+          ],
+          "pending_tlcs": 0
+        }
+      }
+    }
+  },
+  "network": "local_offckb_devnet",
+  "chain": "ckb_dev",
+  "genesis": "0x334344de0a2691374f9220952fe87930e4ec017a651821f311faae73ab778015",
+  "station_delta_shannons": 10000,
+  "purpose": "Isolated rail diagnostic before the campaign"
+}

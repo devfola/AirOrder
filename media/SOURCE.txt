@@ -1,0 +1,13 @@
+Northline Coffee is a fictional advertiser created for the AirOrder demonstration.
+
+northline-coffee.wav is an original 30-second spot. The Python function
+audio_engine.ensure_creative combines its original synthesized music with the
+included spoken track, northline-voice.wav. No third-party music or broadcast
+recording is included. The voice was synthesized locally with the installed
+Microsoft Zira Desktop voice using Windows System.Speech at rate -1.
+
+Script
+
+Northline Coffee. Every morning starts somewhere. Ours starts before sunrise,
+down by the harbor. Fresh beans, roasted in small batches. Stop by Northline,
+and take a little of the morning with you. Northline Coffee. Find your first light.

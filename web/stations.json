@@ -1,0 +1,897 @@
+{
+  "sources": [
+    {
+      "id": "ncra",
+      "name": "NCRA/ANREC · !earshot station directory",
+      "url": "https://earshot-distro.ca/stations-using-edds/"
+    },
+    {
+      "id": "met",
+      "name": "Met Radio",
+      "url": "https://www.metradio.ca/"
+    },
+    {
+      "id": "valley",
+      "name": "Vernon Community Radio Society",
+      "url": "https://valleyfm.ca/faqs/"
+    },
+    {
+      "id": "ckua",
+      "name": "CKUA Radio Network",
+      "url": "https://ckua.com/our-story/"
+    },
+    {
+      "id": "siksika",
+      "name": "Siksika Media · CFXX",
+      "url": "https://aitsiniki.com/about/"
+    },
+    {
+      "id": "qccr",
+      "name": "Queens County Community Radio",
+      "url": "https://www.qccrfm.com/"
+    },
+    {
+      "id": "cjro",
+      "name": "CJRO Radio",
+      "url": "https://www.cjroradio.com/about"
+    },
+    {
+      "id": "northumberland",
+      "name": "NCRA/ANREC · CFWN profile",
+      "url": "https://archive.ncra.ca/members/member-directory/cfwn-fm"
+    },
+    {
+      "id": "tyendinaga",
+      "name": "Tsi Tyónnheht Onkwawén:na · CKYA Radio",
+      "url": "https://tto-kenhteke.org/ckya-radio/"
+    }
+  ],
+  "stations": [
+    {
+      "id": "power181",
+      "name": "181.FM Power 181",
+      "city": "United States",
+      "region": "Top 40",
+      "country": "US",
+      "source": "181fm"
+    },
+    {
+      "id": "cjlx",
+      "name": "91X",
+      "city": "Belleville",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CJLX"
+    },
+    {
+      "id": "cfmu",
+      "name": "93.3 CFMU-FM",
+      "city": "Hamilton",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CFMU"
+    },
+    {
+      "id": "cfav",
+      "name": "97.9 Valley FM",
+      "city": "Vernon",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "valley",
+      "callSign": "CFAV"
+    },
+    {
+      "id": "ckwr",
+      "name": "98.5 CKWR-FM",
+      "city": "Kitchener",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CKWR"
+    },
+    {
+      "id": "cjpe",
+      "name": "99.3 County FM",
+      "city": "Picton",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CJPE"
+    },
+    {
+      "id": "chop",
+      "name": "102.7 CHOP FM",
+      "city": "Newmarket",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CHOP"
+    },
+    {
+      "id": "cfxx",
+      "name": "104.7 The Nation Station",
+      "city": "Siksika Nation",
+      "region": "Alberta",
+      "country": "Canada",
+      "source": "siksika",
+      "callSign": "CFXX"
+    },
+    {
+      "id": "cjai",
+      "name": "Amherst Island Radio",
+      "city": "Stella",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CJAI"
+    },
+    {
+      "id": "ckvb",
+      "name": "Bay of Islands Radio 100.1 FM",
+      "city": "Corner Brook",
+      "region": "Newfoundland and Labrador",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CKVB"
+    },
+    {
+      "id": "cfbw",
+      "name": "Bluewater Radio",
+      "city": "Hanover",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CFBW"
+    },
+    {
+      "id": "cfbu",
+      "name": "Brock University Student Radio",
+      "city": "St. Catharines",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CFBU"
+    },
+    {
+      "id": "chcr",
+      "name": "Canadian Homegrown Community Radio",
+      "city": "Killaloe",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CHCR"
+    },
+    {
+      "id": "ckha",
+      "name": "Canoe FM",
+      "city": "Haliburton",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CKHA"
+    },
+    {
+      "id": "cjbu",
+      "name": "Caper Radio",
+      "city": "Sydney",
+      "region": "Nova Scotia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CJBU"
+    },
+    {
+      "id": "cfbx",
+      "name": "CFBX 92.5 FM",
+      "city": "Kamloops",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CFBX"
+    },
+    {
+      "id": "cfis",
+      "name": "CFIS",
+      "city": "Prince George",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CFIS"
+    },
+    {
+      "id": "cfrc",
+      "name": "CFRC",
+      "city": "Kingston",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CFRC"
+    },
+    {
+      "id": "cfrh",
+      "name": "CFRH",
+      "city": "Penetanguishene",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CFRH"
+    },
+    {
+      "id": "cfur",
+      "name": "CFUR Radio",
+      "city": "Prince George",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CFUR"
+    },
+    {
+      "id": "cfuv",
+      "name": "CFUV 101.9 FM",
+      "city": "Victoria",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CFUV"
+    },
+    {
+      "id": "chfr",
+      "name": "CHFR-FM",
+      "city": "Hornby Island",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CHFR"
+    },
+    {
+      "id": "chly",
+      "name": "CHLY 101.7 FM",
+      "city": "Nanaimo",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CHLY"
+    },
+    {
+      "id": "chma",
+      "name": "CHMA-FM",
+      "city": "Sackville",
+      "region": "New Brunswick",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CHMA"
+    },
+    {
+      "id": "chod",
+      "name": "CHOD 92.1 FM",
+      "city": "Cornwall",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CHOD"
+    },
+    {
+      "id": "choq",
+      "name": "CHOQ-FM",
+      "city": "Toronto",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CHOQ"
+    },
+    {
+      "id": "chsr",
+      "name": "CHSR",
+      "city": "Fredericton",
+      "region": "New Brunswick",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CHSR"
+    },
+    {
+      "id": "chyz",
+      "name": "CHYZ 94.3 FM",
+      "city": "Quebec City",
+      "region": "Quebec",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CHYZ"
+    },
+    {
+      "id": "cidi",
+      "name": "CIDI 99.1 FM",
+      "city": "Brome Lake",
+      "region": "Quebec",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CIDI"
+    },
+    {
+      "id": "citr",
+      "name": "CiTR 101.9 FM",
+      "city": "Vancouver",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CITR"
+    },
+    {
+      "id": "ciut",
+      "name": "CIUT-FM 89.5 FM",
+      "city": "Toronto",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CIUT"
+    },
+    {
+      "id": "civl",
+      "name": "CIVL Radio",
+      "city": "Abbotsford",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CIVL"
+    },
+    {
+      "id": "cjam",
+      "name": "CJAM FM",
+      "city": "Windsor",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CJAM"
+    },
+    {
+      "id": "cjlo",
+      "name": "CJLO",
+      "city": "Montréal",
+      "region": "Quebec",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CJLO"
+    },
+    {
+      "id": "cjmq",
+      "name": "CJMQ-FM 88.9 FM",
+      "city": "Sherbrooke",
+      "region": "Quebec",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CJMQ"
+    },
+    {
+      "id": "cjse",
+      "name": "CJSE Country 89",
+      "city": "Shediac",
+      "region": "New Brunswick",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CJSE"
+    },
+    {
+      "id": "cjsf",
+      "name": "CJSF 90.1 FM",
+      "city": "Burnaby",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CJSF"
+    },
+    {
+      "id": "cjsr",
+      "name": "CJSR 88.5 FM",
+      "city": "Edmonton",
+      "region": "Alberta",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CJSR"
+    },
+    {
+      "id": "cjsw",
+      "name": "CJSW Radio",
+      "city": "Calgary",
+      "region": "Alberta",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CJSW"
+    },
+    {
+      "id": "cjuc",
+      "name": "CJUC",
+      "city": "Whitehorse",
+      "region": "Yukon",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CJUC"
+    },
+    {
+      "id": "ckcu",
+      "name": "CKCU FM",
+      "city": "Ottawa",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CKCU"
+    },
+    {
+      "id": "ckdu",
+      "name": "CKDU 88.1 FM",
+      "city": "Halifax",
+      "region": "Nova Scotia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CKDU"
+    },
+    {
+      "id": "cklu",
+      "name": "CKLU 96.7FM",
+      "city": "Sudbury",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CKLU"
+    },
+    {
+      "id": "ckms",
+      "name": "CKMS 102.7 FM",
+      "city": "Waterloo",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CKMS"
+    },
+    {
+      "id": "ckua",
+      "name": "CKUA Radio Network",
+      "city": "Edmonton / Calgary",
+      "region": "Alberta",
+      "country": "Canada",
+      "source": "ckua",
+      "callSign": "CKUA"
+    },
+    {
+      "id": "ckut",
+      "name": "CKUT 90.3fm",
+      "city": "Montréal",
+      "region": "Quebec",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CKUT"
+    },
+    {
+      "id": "ckuw",
+      "name": "CKUW FM",
+      "city": "Winnipeg",
+      "region": "Manitoba",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CKUW"
+    },
+    {
+      "id": "ckxu",
+      "name": "CKXU 88.3 FM",
+      "city": "Lethbridge",
+      "region": "Alberta",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CKXU"
+    },
+    {
+      "id": "ckya",
+      "name": "CKYA Radio",
+      "city": "Tyendinaga Mohawk Territory",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "tyendinaga",
+      "callSign": "CKYA"
+    },
+    {
+      "id": "cktz",
+      "name": "Cortes Community Radio",
+      "city": "Manson's Landing",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CKTZ"
+    },
+    {
+      "id": "ckve",
+      "name": "Cove FM",
+      "city": "Hubbards",
+      "region": "Nova Scotia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CKVE"
+    },
+    {
+      "id": "ches",
+      "name": "Erin Community Radio",
+      "city": "Erin",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CHES"
+    },
+    {
+      "id": "cfml",
+      "name": "Evolution 107.9",
+      "city": "Burnaby",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CFML"
+    },
+    {
+      "id": "golden-coop-radio",
+      "name": "Golden Coop Radio",
+      "city": "Golden",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra"
+    },
+    {
+      "id": "cjly",
+      "name": "Kootenay Co-op Radio",
+      "city": "Nelson",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CJLY"
+    },
+    {
+      "id": "cfmh",
+      "name": "Local 107.3 FM",
+      "city": "Saint John",
+      "region": "New Brunswick",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CFMH"
+    },
+    {
+      "id": "cilu",
+      "name": "LU Radio",
+      "city": "Thunder Bay",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CILU"
+    },
+    {
+      "id": "cjtm",
+      "name": "Met Radio",
+      "city": "Toronto",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "met",
+      "callSign": "CJTM"
+    },
+    {
+      "id": "cfwn",
+      "name": "Northumberland 89.7",
+      "city": "Cobourg",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "northumberland",
+      "callSign": "CFWN"
+    },
+    {
+      "id": "cjnu",
+      "name": "Nostalgia Broadcasting Cooperative",
+      "city": "Winnipeg",
+      "region": "Manitoba",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CJNU"
+    },
+    {
+      "id": "cfpq",
+      "name": "Paqtnkek Radio Society",
+      "city": "Paqtnkek Mi'kmaw Nation",
+      "region": "Nova Scotia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CFPQ"
+    },
+    {
+      "id": "chet",
+      "name": "Peace FM",
+      "city": "Chetwynd",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CHET"
+    },
+    {
+      "id": "cfuz",
+      "name": "Peach City Radio",
+      "city": "Penticton",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CFUZ"
+    },
+    {
+      "id": "pender-radio",
+      "name": "Pender Radio",
+      "city": "Pender Island",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra"
+    },
+    {
+      "id": "cjmp",
+      "name": "Powell River Community Radio",
+      "city": "Powell River",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CJMP"
+    },
+    {
+      "id": "cjqc",
+      "name": "QCCR 99.3 FM",
+      "city": "Liverpool",
+      "region": "Nova Scotia",
+      "country": "Canada",
+      "source": "qccr",
+      "callSign": "CJQC"
+    },
+    {
+      "id": "qcindie",
+      "name": "QCIndie",
+      "city": "Regina",
+      "region": "Saskatchewan",
+      "country": "Canada",
+      "source": "ncra"
+    },
+    {
+      "id": "chls",
+      "name": "Radio Lillooet",
+      "city": "Lillooet",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CHLS"
+    },
+    {
+      "id": "radio-sidney",
+      "name": "Radio Sidney",
+      "city": "Sidney",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra"
+    },
+    {
+      "id": "radio-webphre",
+      "name": "Radio Webphré",
+      "city": "Magog",
+      "region": "Quebec",
+      "country": "Canada",
+      "source": "ncra"
+    },
+    {
+      "id": "chrw",
+      "name": "Radio Western",
+      "city": "London",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CHRW"
+    },
+    {
+      "id": "cjtr",
+      "name": "Regina Community Radio",
+      "city": "Regina",
+      "region": "Saskatchewan",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CJTR"
+    },
+    {
+      "id": "chha",
+      "name": "San Lorenzo Community Radio",
+      "city": "Toronto",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CHHA"
+    },
+    {
+      "id": "cfcr",
+      "name": "Saskatoon Community Radio",
+      "city": "Saskatoon",
+      "region": "Saskatchewan",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CFCR"
+    },
+    {
+      "id": "cfep",
+      "name": "Seaside FM",
+      "city": "Halifax",
+      "region": "Nova Scotia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CFEP"
+    },
+    {
+      "id": "cick",
+      "name": "Smithers Community Radio",
+      "city": "Smithers",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CICK"
+    },
+    {
+      "id": "vf2590",
+      "name": "Stoke FM",
+      "city": "Revelstoke",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "VF2590"
+    },
+    {
+      "id": "ckar",
+      "name": "The Bay 88.7 FM",
+      "city": "Huntsville",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CKAR"
+    },
+    {
+      "id": "cjro",
+      "name": "The Beat · CJRO Radio",
+      "city": "Carlsbad Springs",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "cjro",
+      "callSign": "CJRO"
+    },
+    {
+      "id": "ckvi",
+      "name": "The Cave",
+      "city": "Kingston",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CKVI"
+    },
+    {
+      "id": "ckoa",
+      "name": "The Coast",
+      "city": "Glace Bay",
+      "region": "Nova Scotia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CKOA"
+    },
+    {
+      "id": "cfxu",
+      "name": "The Fox",
+      "city": "Antigonish",
+      "region": "Nova Scotia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CFXU"
+    },
+    {
+      "id": "the-hub-nanton-radio",
+      "name": "The Hub - Nanton Radio",
+      "city": "Nanton",
+      "region": "Alberta",
+      "country": "Canada",
+      "source": "ncra"
+    },
+    {
+      "id": "cfyt",
+      "name": "The Spirit of Dawson",
+      "city": "Dawson",
+      "region": "Yukon",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CFYT"
+    },
+    {
+      "id": "cfff",
+      "name": "Trent Radio",
+      "city": "Peterborough",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CFFF"
+    },
+    {
+      "id": "u-radio-canada",
+      "name": "U Radio Canada",
+      "city": "Winnipeg",
+      "region": "Manitoba",
+      "country": "Canada",
+      "source": "ncra"
+    },
+    {
+      "id": "cjum",
+      "name": "UMFM",
+      "city": "Winnipeg",
+      "region": "Manitoba",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CJUM"
+    },
+    {
+      "id": "cfru",
+      "name": "University of Guelph Radio",
+      "city": "Guelph",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CFRU"
+    },
+    {
+      "id": "cjhr",
+      "name": "Valley Heritage Radio",
+      "city": "Renfrew",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CJHR"
+    },
+    {
+      "id": "valley-radio-94-5-fm",
+      "name": "Valley Radio 94.5 FM",
+      "city": "Grand Falls-Windsor",
+      "region": "Newfoundland and Labrador",
+      "country": "Canada",
+      "source": "ncra"
+    },
+    {
+      "id": "cfro",
+      "name": "Vancouver CO-OP Radio",
+      "city": "Vancouver",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CFRO"
+    },
+    {
+      "id": "chry",
+      "name": "Vibe 105",
+      "city": "Toronto",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CHRY"
+    },
+    {
+      "id": "chbb",
+      "name": "Voice of Bonnie Bay",
+      "city": "Norris Point",
+      "region": "Newfoundland and Labrador",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CHBB"
+    },
+    {
+      "id": "ckvs",
+      "name": "Voice of the Shuswap",
+      "city": "Salmon Arm",
+      "region": "British Columbia",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CKVS"
+    },
+    {
+      "id": "ciws",
+      "name": "Whistle FM",
+      "city": "Whitchurch-Stouffville",
+      "region": "Ontario",
+      "country": "Canada",
+      "source": "ncra",
+      "callSign": "CIWS"
+    }
+  ]
+}
